@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dragon Ball Characters</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>Dragon Ball Characters</h1>
+    <p class="subtitle">Listado con paginación y favoritos</p>
+  </header>
+
+  <main class="container">
+    <section class="toolbar">
+      <div class="status" id="status">Cargando...</div>
+
+      <div class="pagination">
+        <button class="btn" id="btnFirst" title="Inicio">⏮</button>
+        <button class="btn" id="btnPrev" title="Anterior">◀</button>
+
+        <span class="page-info" id="pageInfo">Página 1 de 1</span>
+
+        <button class="btn" id="btnNext" title="Siguiente">▶</button>
+        <button class="btn" id="btnLast" title="Final">⏭</button>
+      </div>
+    </section>
+
+    <section class="grid" id="grid"></section>
+  </main>
+
+  <footer class="footer">
+    <small>
+      Hecho con HTML, CSS y JS puro · API: dragonball-api.com <br />
+      <strong>by Abel Mercado</strong>
+    </small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
